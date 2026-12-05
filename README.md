@@ -717,6 +717,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 | [Upwork — CV Writers](https://www.upwork.com/freelance-jobs/resume-writing/) 💰 | Marketplace | Vetted freelance resume writers |
 | [Korn Ferry — Resume Services](https://www.kornferry.com) 🏢 💰 | Executive | Executive CV + personal branding |
 | [The Muse — Resume Review](https://www.themuse.com/advice/resume-review) 🆓 | Editorial + Review | Free guides + paid coaching |
+| [The Check](https://www.templuno.com/p/the-check.html) 🆓 | Free ATS check | Paste a resume for an ATS-readiness score and the top three fixes in about six seconds, no signup; free Google Docs resume and cover letter templates alongside |
 
 ### Resume builders
 
