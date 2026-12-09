@@ -994,6 +994,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 | [Hays Salary Guides](https://www.hays.com/salary-guide) 🆓 | Annual salary + market reports |
 | [GulfTalent Reports](https://www.gulftalent.com/resources/market-research) 🆓 | GCC labor market research |
 | [EURES Labour Market Reports](https://eures.europa.eu) 🆓 | EU labor market intelligence |
+| [India digital marketing job-posting study](https://digitalscholar.in/blog/digital-marketing-career-in-india/) 🆓 | Skills and role examples from a keyword-selected sample of 358 India-linked job postings on X, with source notes |
 | [Lenny's Newsletter (Product)](https://www.lennysnewsletter.com) 💰 | Product + career growth (for PM/tech) |
 | [Exponent YouTube](https://www.youtube.com/@tryexponent) 🆓 | Interview prep videos (tech) |
 
