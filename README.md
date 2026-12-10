@@ -726,6 +726,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 | [Zety](https://zety.com) ⭐ 💰 | Popular builder — 20+ templates, AI suggestions |
 | [Resume.io](https://resume.io) 💰 | Simple builder, good free tier |
 | [Canva — Resume](https://www.canva.com/resumes/) 🆓 | Design-forward templates, free |
+| [CareerBoom](https://careerboom.ai) 🆓/💰 | AI career agent: job search, ATS resumes, cover letters, and apply with approval |
 | [FlowCV](https://flowcv.com) 🆓 | Clean, free, ATS-optimized builder |
 | [Overleaf — CV Templates](https://www.overleaf.com/gallery/tagged/cv) 🔓 🆓 | LaTeX CV templates — academic + tech favorite |
 | [Reactive Resume](https://www.rxresu.me) 🔓 🆓 | Open-source, privacy-focused builder |
