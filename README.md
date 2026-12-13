@@ -769,6 +769,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 |---|---|
 | [Teal HQ](https://www.tealhq.com) ⭐ 🆓 | Job tracker + CV tailoring — manual pipeline (use tracker only, no auto-apply) |
 | [Huntr](https://huntr.co) 🆓 | Kanban job tracker + CV + contacts — manual |
+| [Hireex](https://hireex.ai/) 🆓 | Local job tracker for saving vacancy sources, notes and manual application status |
 | [Jobscan](https://www.jobscan.co) 💰 | ATS match rate optimizer — manual CV tailoring |
 | [Rezi](https://www.rezi.ai) 💰 | AI resume + ATS optimization — manual drafts, you submit |
 | [Notion Job Tracker templates](https://www.notion.so/templates) 🆓 | DIY tracker — Notion templates for pipeline |
