@@ -207,6 +207,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 | [Facebook Jobs](https://www.facebook.com/jobs) 🆓 | General | Local/service/hourly roles, underrated for non-tech |
 | [X / Twitter Jobs](https://jobs.x.com) 🆓 | General | Curated tech + media roles, search via hashtags |
 | [BeBee](https://www.bebee.com) 🆓 | Social + Jobs | Professional network with hive-based discovery |
+| [JobList.io](https://joblist.io) 🆓 | General + Niche Network | Umbrella hub for 12 specialist job boards across tech, data, design, finance, sales, marketing, HR, and support |
 
 ---
 
