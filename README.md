@@ -203,6 +203,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 | [Adzuna](https://www.adzuna.com) 🆓 | General | UK/US/EU/AU with competition stats |
 | [Jobicy](https://jobicy.com) 🆓 | General + Remote | Curated remote + tech + general listings |
 | [HiringCafe](https://hiring.cafe) 🆓 | General + Direct | Fresh feed straight from company career pages |
+ | [Traceroster](https://traceroster.com/reverse-job-board) ☁️ | Reverse Job Board | Opt-in candidate discovery platform connecting job seekers with recruiters via plain-English search |
 | [Xing Jobs](https://www.xing.com/jobs) 🆓 | Professional network + Jobs | DACH professional network + jobs + company reviews |
 | [Facebook Jobs](https://www.facebook.com/jobs) 🆓 | General | Local/service/hourly roles, underrated for non-tech |
 | [X / Twitter Jobs](https://jobs.x.com) 🆓 | General | Curated tech + media roles, search via hashtags |
