@@ -881,6 +881,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 | [Meetup](https://www.meetup.com) ⭐ 🆓 | Local professional meetups per city/skill — best networking default in this guide |
 | [XING](https://www.xing.com) 🆓 | DACH professional network — events, groups, jobs |
 | [Lunchclub](https://lunchclub.com) 🆓 | AI-matched 1:1 professional intros |
+| [clinko.ai](https://clinko.ai/en/tools/linkedin-connection-request-generator) 🆓 | Draft a short LinkedIn invitation to a recruiter or alum and check the character count |
 | [Polywork](https://www.polywork.com) 🆓 | Portfolio + collaboration network |
 | [Slack communities](https://www.slofile.com) 🆓 | Slack groups per domain (search slofile.com for your niche) |
 | [Discord — tech communities](https://discord.com) 🆓 | Active tech/design communities with hiring channels |
