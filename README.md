@@ -403,6 +403,7 @@ Every section opens with a **primer** (the mental model you need), then lists th
 | [FlexJobs](https://www.flexjobs.com) 💰 | Vetted remote + flexible jobs, scam-free curation |
 | [Working Nomads](https://www.workingnomads.com) 🆓 | Remote list with email digest |
 | [Remotive](https://remotive.com) 🆓 | Remote community + job board |
+| [FreshRemoteRoles](https://freshremoteroles.com/) 🆓 | Jobs checked for fully remote work, directly from company career pages |
 | [JustRemote](https://justremote.co) 🆓 | Remote jobs with location filters |
 | [Remote.co](https://remote.co) 🆓 | Hand-curated remote jobs (FlexJobs sister) |
 | [Himalayas](https://himalayas.app) ⭐ 🆓 | Remote-first company directory + jobs, good filters |
